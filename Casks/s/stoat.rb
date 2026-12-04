@@ -2,9 +2,9 @@ cask "stoat" do
   arch arm:   "arm64",
        intel: "x64"
 
-  version "1.5.4"
-  sha256 arm:   "99395c607acab3a61834ccbbf874f2e05e4ad4a7782747f987376d14145e9fbf",
-         intel: "a8ea9ec32fd47881b4db4ecfbe3dac0bbc64b6db9f1e85b87cf57a1575ae11c9"
+  version "1.6.0"
+  sha256 arm:   "680fa54a1715962016ba80ae7920551802d68413075edaa06cec79c69dfd6922",
+         intel: "a822c72c9cec41f06a2a194fa4357b02c1e05a2409e51cfe4901b1ce1ce22fd8"
 
   url "https://github.com/stoatchat/for-desktop/releases/download/v#{version}/Stoat-darwin-#{arch}-#{version}.zip"
   name "Stoat"
